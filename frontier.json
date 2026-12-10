@@ -1,0 +1,12 @@
+{
+  "slug": "baltimore-audit",
+  "nodeId": "baltimore-audit",
+  "title": "Baltimore spending audit",
+  "shortLabel": "Baltimore audit",
+  "question": "Where does Baltimore's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-baltimore-audit",
+  "benchmarkToolsSha": null
+}
